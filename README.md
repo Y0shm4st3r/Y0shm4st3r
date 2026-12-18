@@ -1,5 +1,7 @@
 ### Hi, I'm Joshua 👋
 
+🇺🇸 English · 🇵🇷 [Español](#-español)
+
 Computer Engineering student from Puerto Rico. I run a self-hosted homelab, tinker with Linux on the desktop and build tools I actually use every day.
 
 🌐 **[yoshimaster.com](https://yoshimaster.com)** — portfolio and case studies (English / Español)
@@ -31,3 +33,17 @@ Computer Engineering student from Puerto Rico. I run a self-hosted homelab, tink
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=flat&logo=proxmox&logoColor=white)
 ![Blender](https://img.shields.io/badge/Blender-F5792A?style=flat&logo=blender&logoColor=white)
+
+---
+
+### 🇵🇷 Español
+
+Estudiante de Ingeniería en Computadoras en Puerto Rico. Tengo un homelab propio, cacharreo con Linux en el escritorio y hago herramientas que uso todos los días.
+
+🌐 **[yoshimaster.com](https://yoshimaster.com)**: portafolio y casos de estudio (English / Español)
+
+- 🏠 **Homelab**: Proxmox, OPNsense, WireGuard y servicios en Docker 24/7
+- 🐧 **Linux**: Hyprland en distros basadas en Arch, NVIDIA y laptops
+- 🖨️ **Impresión 3D**: firmware a medida y figuras modeladas en Blender
+- 🦀 **Aprendiendo**: Rust, Python y desarrollo con IA
+- 🎓 **[UnsyncLabs](https://github.com/UnsyncLabs)**: cofundador; hacemos herramientas libres como [dojo-learn](https://github.com/UnsyncLabs/dojo-learn)
